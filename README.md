@@ -177,7 +177,7 @@ The project also provided practical experience in Python-based data analysis, da
 
 **Project Type:** Data Mining and Machine Learning
 
-**Domain:** Data Science | Machine Learning | Predictive Analytics
+**Domain:** Data Science | Machine Learning | Predictive Analytics | Data Analysis
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 
